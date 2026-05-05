@@ -1,0 +1,7 @@
+veteran_app/
+├── main.py              # মেইন প্রোগ্রাম
+├── database.py          # ডাটাবেস ম্যানেজমেন্ট
+├── registration.py      # সদস্য রেজিস্ট্রেশন
+├── members.py           # সদস্য তালিকা
+├── events.py            # ইভেন্ট ম্যানেজমেন্ট
+└── settings.py          # সেটিংস
